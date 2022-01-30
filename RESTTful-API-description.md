@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+Image filter vai mikä vittu olikaan nimi :D Web API presents way to apply filters to images and browse through images that other people have applied a filter to. Images are categorized and grouped together by the applied filter or by the user who uploaded the image. While anyone can browse through the images, only registered users are able to upload and apply filters to images. Registered users also have the capability to delete or modify images they, and only they, have uploaded. The API could be a part of larger system for people to either to create meme images or to host images. The API would be responsible for the handling of user data and images, while a different component would be responsible for displaying them.
 
 ---
 
@@ -89,7 +89,8 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: *Write your text here and draw the diagram*\
+The API allows users to apply filters to images they have uploaded. Each filter has a name and a digital image processing pattern. Digital image processing pattern is the algorithm which is applied to the image when user chooses to use the filter. Each image is categorized by the filter used. Each filter is equivalent to only one category. Each category can have 0 or more images. One image can only have one category. Each user has a profile. The profile shows their username, how many images they have uploaded, and show all the images they have uploaded.
 
 ---
 
@@ -107,7 +108,8 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+One service could be a create-a-meme site where user can easily apply meme filters to images. The service would send the image and the chosen filter to the API, which would then apply the filter to the image and return the result back to the service.
+Second service could be an image sharing site in the style of pastebin but for images, if given the option that the user can upload an image without applying a filter to it. The API would then handle the uploading and storing of images, while the service would be responsible for displaying the images.
 
 
 
