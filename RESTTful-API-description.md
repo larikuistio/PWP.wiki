@@ -135,7 +135,10 @@ One example of an API with similar functionality is the [iLoveIMG API](https://d
 
 The start resource assigns the user a task id and a server that they will use for futher requests. Upload allows the user to upload images to the server for processing. Process allows the user to process the uploaded images, the supported operations are resizeimage, cropimage, compressimage, convertimage, watermarkimage, repairimage and rotateimage. Finally, download allows the user to download the processed images. The API also has an additional resource called "task" that gives information about the tasks status.
 
+#### Example 2 - Meme Maker API
+[Meme Maker API](https://mememaker.github.io/API/) allows users to pick from a collection of memes or post their own.
 
+It supports 6 different functionalities. "GET all memes" uses a GET method to retrieve the top 24 results page wise. "POST a new meme" uses POST to add new memes to the database, and it requires authentication. "GET particular meme" uses GET to get details of a particular meme based on its ID. "UPDATA an existing meme" uses PUT to update a meme that already exits in the database, it also requires authentication. "GET submissions" uses GET to get the latest 24 submissions page wise or all submissions for a given meme ID. "POST a new submission" uses POST to add a new submission for a particular meme.
 
 ---
 
