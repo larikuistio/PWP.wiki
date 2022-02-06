@@ -130,8 +130,12 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ---
 
 
+#### Example 1 - iLoveIMG API
+One example of an API with similar functionality is the [iLoveIMG API](https://developer.iloveimg.com/). The API consists of 4 basic request instructions; "start task", "upload", "process" and "download". "start" and "download" use GET requests and "upload" and "process" use POST. The API uses tokens for authentication.
 
-:pencil2: *Write your text here*
+The start resource assigns the user a task id and a server that they will use for futher requests. Upload allows the user to upload images to the server for processing. Process allows the user to process the uploaded images, the supported operations are resizeimage, cropimage, compressimage, convertimage, watermarkimage, repairimage and rotateimage. Finally, download allows the user to download the processed images. The API also has an additional resource called "task" that gives information about the tasks status.
+
+
 
 ---
 
