@@ -147,7 +147,7 @@ It supports 6 different functionalities. "GET all memes" uses a GET method to re
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
+|Related work |Lari Kuistio|1h|
 |||| 
 |||| 
 |||| 
