@@ -166,7 +166,7 @@ Filter database model. Represents a filter used for filtering the images
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Implementation & documentation|Lari Kuistio|12 h| 
 |||| 
 |||| 
 |||| 
