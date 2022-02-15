@@ -86,6 +86,42 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ||||||| 
 ||||||| 
 
+User database model. Represents a user of the API
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|integers|primary key in database|default|primary key|
+|username|string|strings|API users username|unique, not null|| 
+|email|string|strings|API users email|not null|| 
+|password hash|string|strings|API users password hash|not null|| 
+
+Image database model. Represents images stored in the database
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|integers|primary key in database|default|primary key|
+|image|string|strings|image as a hex string|not null|| 
+|uploader|integer|integers|foreign key that refers to user who uploaded image|default|foreign key| 
+
+FilteredImage database model. Represents filtered images stored in the database
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|integers|primary key in database|default|primary key|
+|image|string|strings|image as a hex string|not null|| 
+|orig_image_id|integer|integers|foreign key that refers to the original unprocessed image|default|foreign key| 
+|filt_id|integer|integers|foreign key that refers to the filter used for filtering the image|default|foreign key| 
+|uploader|integer|integers|foreign key that refers to the uploader of the filtered image|default|foreign key| 
+
+Filter database model. Represents a filter used for filtering the images
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|integers|primary key in database|default|primary key|
+|name|string|strings|filters name|unique, not null|| 
+|description|string|strings|filters description|not null|| 
+
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ![](https://raw.githubusercontent.com/wiki/larikuistio/PWP/img/db_diagram.png)
