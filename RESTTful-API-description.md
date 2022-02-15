@@ -149,7 +149,7 @@ It supports 6 different functionalities. "GET all memes" uses a GET method to re
 |**Task** | **Student**|**Estimated time**|
 |:-----:|:-----:|:-----:|
 |Related work & diagram|Lari Kuistio|1.5 h| 
-|||| 
+|API Description, Main concepts and relations, API uses|Saku Salo|3.5h| 
 |||| 
 |||| 
 |||| 
