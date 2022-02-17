@@ -92,7 +92,7 @@ User database model. Represents a user of the API
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|integers|primary key in database|default|primary key|
 |username|string|strings|API users username|unique, not null|| 
-|email|string|strings|API users email|not null|| 
+|email|string|strings|API users email|unique, not null|| 
 |password hash|string|strings|API users password hash|not null|| 
 
 Image database model. Represents images stored in the database
